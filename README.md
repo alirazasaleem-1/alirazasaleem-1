@@ -157,15 +157,16 @@ Analyze GitHub profiles and generate useful developer insights.
 
 ---
 
-## 🎓 CampusKit
+## 🎓 CampusKit — CGPA Pro
 
-A collection of practical tools built for students.
+An offline-first GPA & CGPA calculator built for UAF students. No accounts, no backend: everything stays in your browser.
 
 ### Features
 
-* 📚 Student Utilities
-* ⚡ Productivity Tools
-* 🎓 Learning Resources
+* 🧮 Semester GPA & overall CGPA calculation
+* 🎯 Target CGPA planner
+* 👥 Multiple student profiles (AG number)
+* 📤 Export / import your records
 
 **Repository**
 
@@ -173,7 +174,20 @@ A collection of practical tools built for students.
 
 **Live Demo**
 
-🌐 https://alirazasaleem0000.pythonanywhere.com/
+🌐 https://alirazasaleem-1.github.io/Campus-Kit/
+
+---
+
+## 📂 More Projects
+
+| Project | What it is |
+|---|---|
+| [Credit Scoring Model](https://github.com/alirazasaleem-1/CodeAlpha_CreditScoringModel) | ML model that predicts loan default risk, with a Streamlit app |
+| [FESCO Bill Analyzer](https://github.com/alirazasaleem-1/fesco-bill-analyzer) | Streamlit app that scrapes and analyzes FESCO electricity bills |
+| [AI Engineering Projects](https://github.com/alirazasaleem-1/AI-Engineering-Projects) | My path from Python foundations to Gemini & Hugging Face apps |
+| [Python Learning Journey](https://github.com/alirazasaleem-1/01_PYTHON) | 60 days of Python, OOP, Pandas and mini projects in one place |
+
+🌐 **Portfolio:** https://alirazasaleem-1.github.io/Ali-s---Portfolio-/
 
 ---
 
