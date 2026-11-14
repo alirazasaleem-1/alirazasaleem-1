@@ -185,7 +185,7 @@ An offline-first GPA & CGPA calculator built for UAF students. No accounts, no b
 | [Credit Scoring Model](https://github.com/alirazasaleem-1/CodeAlpha_CreditScoringModel) | ML model that predicts loan default risk, with a Streamlit app |
 | [FESCO Bill Analyzer](https://github.com/alirazasaleem-1/fesco-bill-analyzer) | Streamlit app that scrapes and analyzes FESCO electricity bills |
 | [AI Engineering Projects](https://github.com/alirazasaleem-1/AI-Engineering-Projects) | My path from Python foundations to Gemini & Hugging Face apps |
-| [Python Learning Journey](https://github.com/alirazasaleem-1/01_PYTHON) | 60 days of Python, OOP, Pandas and mini projects in one place |
+| [Python Learning Journey](https://github.com/alirazasaleem-1/python-learning) | 60 days of Python, OOP, Pandas and mini projects in one place |
 
 🌐 **Portfolio:** https://alirazasaleem-1.github.io/Ali-s---Portfolio-/
 
