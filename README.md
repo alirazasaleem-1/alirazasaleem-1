@@ -221,6 +221,16 @@ An offline-first GPA & CGPA calculator built for UAF students. No accounts, no b
 
 ---
 
+# 🏅 Certifications
+
+| Certificate | Issuer | Date | ID |
+|---|---|---|---|
+| SkillQuest – Generative AI Literacy | Simplilearn SkillUp | November 2026 | 71145655 |
+| Introduction to Prompt Engineering | Simplilearn SkillUp | September 2026 | 10696715 |
+| Machine Learning Internship | CodeAlpha | July – August 2026 | CA/DF1/210799 |
+
+---
+
 # 🌱 Currently Learning
 
 * 🤖 Artificial Intelligence
